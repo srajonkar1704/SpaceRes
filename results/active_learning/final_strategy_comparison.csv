@@ -1,0 +1,5 @@
+,records_acquired,records_acquired,records_acquired,cumulative_positives,cumulative_positives,cumulative_positives,cumulative_positive_systems,cumulative_positive_systems,cumulative_positive_systems
+,mean,std,median,mean,std,median,mean,std,median
+strategy,,,,,,,,,
+Random,65.76666666666667,5.519141195895417,66.0,5.3,0.9878573120474017,5.0,4.766666666666667,0.9352607356658147,5.0
+Uncertainty,71.0,4.472135954999584,71.0,10.2,2.455114296096325,10.0,9.066666666666666,1.7005746155310288,9.0

@@ -1,0 +1,6 @@
+round,systems_acquired,records_acquired,positives_discovered,positive_systems_discovered,cumulative_positives,cumulative_positive_systems
+1,10,17,0,0,4,4
+2,20,31,0,0,4,4
+3,30,41,0,0,4,4
+4,40,56,0,0,4,4
+5,50,75,0,0,4,4

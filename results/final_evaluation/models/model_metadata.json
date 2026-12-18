@@ -1,0 +1,73 @@
+{
+    "project": "Exoplanet Candidate Prioritization",
+    "research_objective": "Evaluate whether environmental features improve prioritization beyond TSM.",
+    "target": {
+        "column": "p_habitable",
+        "meaning": "PHL catalog-derived binary classification. Not independently verified habitability.",
+        "positive_class": 1
+    },
+    "models": {
+        "TSM-only": {
+            "filename": "tsm_only_model.joblib",
+            "features": [
+                "calculated_tsm"
+            ],
+            "number_of_features": 1
+        },
+        "Environmental-only": {
+            "filename": "environmental_only_model.joblib",
+            "features": [
+                "pl_rade",
+                "pl_bmasse",
+                "pl_dens",
+                "pl_eqt",
+                "pl_insol",
+                "pl_orbsmax",
+                "pl_orbeccen",
+                "st_teff",
+                "st_lum",
+                "st_met",
+                "st_mass",
+                "st_age"
+            ],
+            "number_of_features": 12
+        },
+        "Combined": {
+            "filename": "combined_model.joblib",
+            "features": [
+                "calculated_tsm",
+                "pl_rade",
+                "pl_bmasse",
+                "pl_dens",
+                "pl_eqt",
+                "pl_insol",
+                "pl_orbsmax",
+                "pl_orbeccen",
+                "st_teff",
+                "st_lum",
+                "st_met",
+                "st_mass",
+                "st_age"
+            ],
+            "number_of_features": 13
+        }
+    },
+    "training": {
+        "algorithm": "Logistic Regression",
+        "max_iter": 3000,
+        "class_weight": "balanced",
+        "scaler": "StandardScaler",
+        "imputation": "Median",
+        "training_data": "Development dataset only",
+        "split": "StratifiedGroupKFold",
+        "random_state": 42
+    },
+    "evaluation": {
+        "test_records": 517,
+        "test_positive_records": 5,
+        "test_negative_records": 512,
+        "threshold": 0.5
+    },
+    "probability_warning": "Model outputs are raw classification scores expressed as probabilities for the PHL proxy label. They are not calibrated probabilities of actual habitability.",
+    "created_at_utc": "2026-12-18T04:52:11.450514+00:00"
+}
