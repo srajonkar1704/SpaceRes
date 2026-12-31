@@ -1,0 +1,11 @@
+dataset,fold,n_rows,n_hosts,n_pos,n_pos_hosts
+matched_data_2587,1,517,387,5,5
+matched_data_2587,2,518,381,7,4
+matched_data_2587,3,517,387,5,5
+matched_data_2587,4,517,380,6,5
+matched_data_2587,5,518,386,6,6
+exoplanet_model_3465,1,693,516,10,10
+exoplanet_model_3465,2,693,516,10,9
+exoplanet_model_3465,3,693,515,10,9
+exoplanet_model_3465,4,693,513,10,8
+exoplanet_model_3465,5,693,515,9,5

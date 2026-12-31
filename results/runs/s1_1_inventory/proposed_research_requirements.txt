@@ -1,0 +1,28 @@
+# Proposed minimal pinned requirements for SpaceRes research/ (Stage 1 draft)
+# Audited on Python 3.14.4 (.sr environment)
+# Status: PROPOSAL ONLY — do not install or overwrite requirements.txt without approval.
+
+# Core data & scientific computing
+numpy==2.5.5
+pandas==2.3.3
+scipy==1.18.1
+
+# Modelling & persistence
+scikit-learn==1.10.0
+joblib==1.6.0
+
+# Plotting & config
+matplotlib==3.11.2
+seaborn==0.13.2
+PyYAML==6.0.5
+
+# Testing
+pytest==9.2.0
+
+# Optional (already installed in .sr; include only if used in frozen METHODOLOGY.md)
+# imbalanced-learn==0.14.2
+# tqdm==4.70.2
+# astropy==8.0.3
+
+# Pending approval (NOT installed in .sr; required only if approved for Stage 2)
+# xgboost==<version-to-pin-on-approval>

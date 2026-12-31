@@ -1,0 +1,7 @@
+path,rows,columns,unnamed_columns,target_col,label_counts,planet_name_col,unique_planets,host_col,unique_hosts,positive_hosts,sha256
+data/raw/PHL-EC.csv,3875,69,Unnamed: 68,P. Habitable,"{""0"": 3820, ""1"": 55}",P. Name,3875,S. Name,2906,47,6cdfd3f364c4f24d2634febdb7585d7b67aece5f1c32f4ae4764e517689608e8
+ResDA/NASA_exoplanet_dataset.csv,6477,46,,,{},pl_name,6477,hostname,4868,,6d9302e531d8b0fac02fd4efe4021037ad8ee5aee6b3014e4037b1ac1f6fbdee
+data/processed/tsm_validated_candidates.csv,4633,58,,,{},pl_name,4633,hostname,3552,,4cb3878018829c8ca2086ce04ca01aff4cba7d17af6b2343d2a15698f12eb7e0
+data/processed/tsm_nasa_validation.csv,4633,5,,,{},,,,,,e03a8d1298478e7e57bc47bf2311cb6a76963ba2c43e5b60f6a618ed30d57d84
+data/processed/exoplanet_model_dataset.csv,3465,14,,p_habitable,"{""0"": 3416, ""1"": 49}",,,hostname,2575,41,df20f18c1c8fd2817a47c9023d182eac899323e61fa9c9451168817086eeb3b3
+data/processed/matched_data.csv,2587,15,,p_habitable,"{""0"": 2558, ""1"": 29}",,,hostname,1921,25,9fc8706746402a0af549a947ec9a2e503e19e7803574d4a84d8248750b883b61

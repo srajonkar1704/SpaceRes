@@ -1,0 +1,13 @@
+Model,K,Positive Candidates,Precision@K,Recall@K
+TSM-only,10,0,0.0,0.0
+TSM-only,20,0,0.0,0.0
+TSM-only,50,0,0.0,0.0
+TSM-only,100,0,0.0,0.0
+Environmental-only,10,4,0.4,0.8
+Environmental-only,20,5,0.25,1.0
+Environmental-only,50,5,0.1,1.0
+Environmental-only,100,5,0.05,1.0
+Combined,10,3,0.3,0.6
+Combined,20,5,0.25,1.0
+Combined,50,5,0.1,1.0
+Combined,100,5,0.05,1.0

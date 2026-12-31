@@ -1,0 +1,38 @@
+suite,item,reported,reproduced,abs_diff
+Test Eval,TSM-only | Average Precision,0.0136876093086688,0.013687609308668835,3.469446951953614e-17
+Test Eval,TSM-only | ROC-AUC,0.560546875,0.560546875,0.0
+Test Eval,TSM-only | Brier Score,0.2520435310533194,0.2520435310533194,0.0
+Test Eval,TSM-only | Precision,0.0099009900990099,0.009900990099009901,1.734723475976807e-18
+Test Eval,TSM-only | Recall,0.8,0.8,0.0
+Test Eval,TSM-only | F1,0.0195599022004889,0.019559902200488997,9.71445146547012e-17
+Test Eval,Environmental-only | Average Precision,0.41,0.41,0.0
+Test Eval,Environmental-only | ROC-AUC,0.991796875,0.991796875,0.0
+Test Eval,Environmental-only | Brier Score,0.0276729002807555,0.02767290028075558,7.979727989493313e-17
+Test Eval,Environmental-only | Precision,0.2,0.2,0.0
+Test Eval,Environmental-only | Recall,1.0,1.0,0.0
+Test Eval,Environmental-only | F1,0.3333333333333333,0.3333333333333333,0.0
+Test Eval,Combined | Average Precision,0.4027272727272727,0.4027272727272727,0.0
+Test Eval,Combined | ROC-AUC,0.99140625,0.9914062499999999,1.1102230246251565e-16
+Test Eval,Combined | Brier Score,0.0268565769909569,0.0268565769909569,0.0
+Test Eval,Combined | Precision,0.1851851851851851,0.18518518518518517,8.326672684688674e-17
+Test Eval,Combined | Recall,1.0,1.0,0.0
+Test Eval,Combined | F1,0.3125,0.3125,0.0
+Calibration (5x4 OOF),All-negative baseline | Brier Score,0.0112098956320061,0.011209895632006184,8.500145032286355e-17
+Calibration (5x4 OOF),All-negative baseline | Log Loss,0.3871760786441485,0.3871760786441485,0.0
+Calibration (5x4 OOF),TSM-only (Uncalibrated) | Brier Score,0.2480732645588358,0.24807326455883588,8.326672684688674e-17
+Calibration (5x4 OOF),TSM-only (Uncalibrated) | Log Loss,0.6825828911156763,0.6825828911156763,0.0
+Calibration (5x4 OOF),TSM-only (Calibrated) | Brier Score,0.0110808953328986,0.011080895332898662,6.245004513516506e-17
+Calibration (5x4 OOF),TSM-only (Calibrated) | Log Loss,0.0612838366162583,0.061283836616258386,8.326672684688674e-17
+Calibration (5x4 OOF),Environmental-only (Uncalibrated) | Brier Score,0.0233632444022162,0.02336324440221628,7.979727989493313e-17
+Calibration (5x4 OOF),Environmental-only (Uncalibrated) | Log Loss,0.0984636372367531,0.09846363723675318,8.326672684688674e-17
+Calibration (5x4 OOF),Environmental-only (Calibrated) | Brier Score,0.0089419113287935,0.008941911328793522,2.2551405187698492e-17
+Calibration (5x4 OOF),Environmental-only (Calibrated) | Log Loss,0.0292489690248328,0.02924896902483285,5.204170427930421e-17
+Calibration (5x4 OOF),Combined (Uncalibrated) | Brier Score,0.0232561888442167,0.02325618884421675,4.85722573273506e-17
+Calibration (5x4 OOF),Combined (Uncalibrated) | Log Loss,0.0985774151001643,0.09857741510016438,8.326672684688674e-17
+Calibration (5x4 OOF),Combined (Calibrated) | Brier Score,0.0089800648675895,0.008980064867589578,7.806255641895632e-17
+Calibration (5x4 OOF),Combined (Calibrated) | Log Loss,0.0295215596134157,0.0295215596134157,0.0
+Active Learning,Random | Mean cum pos systems,4.766666666666667,4.766666666666667,0.0
+Active Learning,Uncertainty | Mean cum pos systems,9.066666666666666,9.066666666666666,0.0
+Active Learning,Random | Mean records acquired,65.76666666666667,65.76666666666667,0.0
+Active Learning,Uncertainty | Mean records acquired,71.0,71.0,0.0
+Active Learning,Wilcoxon statistic,465.0,465.0,0.0

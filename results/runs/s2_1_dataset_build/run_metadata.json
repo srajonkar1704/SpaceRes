@@ -1,0 +1,41 @@
+{
+  "run_id": "s2_1_dataset_build",
+  "task_id": "S2-1",
+  "created_at_utc": "2026-12-24T10:58:31.080539+00:00",
+  "command": ".sr/bin/python -m research.build_dataset",
+  "git": {
+    "branch": "experiments/final_touches",
+    "commit": "6fb19e5efaec6711de3cba981d8d0277e4c0f4b380a1a28e6b77277b8099be6c",
+    "commit_short": "6fb19e5",
+    "dirty": "True"
+  },
+  "environment": {
+    "python": "3.14.4",
+    "executable": "/home/srajonk/Desktop/Github/SpaceRes/.sr/bin/python",
+    "packages": {
+      "numpy": "2.5.5",
+      "pandas": "2.3.3",
+      "scipy": "1.18.1",
+      "scikit-learn": "1.10.0",
+      "xgboost": "3.5.0",
+      "joblib": "1.6.0",
+      "PyYAML": "6.0.5",
+      "pytest": "9.2.0"
+    }
+  },
+  "inputs_sha256": {
+    "data/raw/PHL-EC.csv": "6cdfd3f364c4f24d2634febdb7585d7b67aece5f1c32f4ae4764e517689608e8",
+    "ResDA/NASA_exoplanet_dataset.csv": "6d9302e531d8b0fac02fd4efe4021037ad8ee5aee6b3014e4037b1ac1f6fbdee",
+    "data/processed/tsm_validated_candidates.csv": "4cb3878018829c8ca2086ce04ca01aff4cba7d17af6b2343d2a15698f12eb7e0"
+  },
+  "seeds": [],
+  "config": {
+    "tsm_join": "left_on_pl_name",
+    "group_id": "normalize_group_id"
+  },
+  "output_sha256": "c8231e17a8c54574334af7bbe55ca84dd81afdc7b10bc2137f1f6974927d6c6f",
+  "rows": 3465,
+  "positives": 49,
+  "groups": 2572,
+  "positive_groups": 41
+}

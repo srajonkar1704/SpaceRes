@@ -1,0 +1,35 @@
+{
+  "run_id": "s2_6_tsm_shortlist",
+  "task_id": "S2-6",
+  "created_at_utc": "2026-12-31T13:40:46.020371+00:00",
+  "command": ".sr/bin/python -m research.experiments.s2_6_tsm_shortlist",
+  "git": {
+    "branch": "experiments/final_touches",
+    "commit": "6fb19e5efaec6711de3cba981d8d0277e4c0f4b380a1a28e6b77277b8099be6c",
+    "commit_short": "6fb19e5",
+    "dirty": "True"
+  },
+  "environment": {
+    "python": "3.14.4",
+    "executable": "/home/srajonk/Desktop/Github/SpaceRes/.sr/bin/python",
+    "packages": {
+      "numpy": "2.5.5",
+      "pandas": "2.3.3",
+      "scipy": "1.18.1",
+      "scikit-learn": "1.10.0",
+      "xgboost": "3.5.0",
+      "joblib": "1.6.0",
+      "PyYAML": "6.0.5",
+      "pytest": "9.2.0"
+    }
+  },
+  "inputs_sha256": {
+    "results/runs/s2_1_dataset_build/audited_dataset.csv": "c8231e17a8c54574334af7bbe55ca84dd81afdc7b10bc2137f1f6974927d6c6f",
+    "results/runs/s2_2_primary_cv/planet_mean_scores.csv": "1b43d4395cbf2373b6180c36e4014b229a41be52a303745b2aeb086fb75679d6"
+  },
+  "seeds": [],
+  "config": {
+    "tsm_coverage_total": 2710,
+    "tsm_coverage_pos": 34
+  }
+}

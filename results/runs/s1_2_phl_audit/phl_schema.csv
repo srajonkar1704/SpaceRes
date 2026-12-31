@@ -1,0 +1,70 @@
+column,dtype,non_null,missing,missing_pct,n_unique
+P. Name,object,3875,0,0.0,3875
+P. Name Kepler,object,2328,1547,39.92,2328
+P. Name KOI,float64,933,2942,75.92,931
+P. Zone Class,object,3829,46,1.19,3
+P. Mass Class,object,3869,6,0.15,6
+P. Composition Class,object,3834,41,1.06,5
+P. Atmosphere Class,object,3790,85,2.19,3
+P. Habitable Class,object,3875,0,0.0,5
+P. Min Mass (EU),float64,1148,2727,70.37,858
+P. Mass (EU),float64,3842,33,0.85,1490
+P. Max Mass (EU),float64,0,3875,100.0,0
+P. Radius (EU),float64,3863,12,0.31,975
+P. Density (EU),float64,3834,41,1.06,345
+P. Gravity (EU),float64,3834,41,1.06,790
+P. Esc Vel (EU),float64,3834,41,1.06,936
+P. SFlux Min (EU),object,3875,0,0.0,3824
+P. SFlux Mean (EU),object,3875,0,0.0,3823
+P. SFlux Max (EU),object,3875,0,0.0,3824
+P. Teq Min (K),float64,3829,46,1.19,3383
+P. Teq Mean (K),float64,3829,46,1.19,3373
+P. Teq Max (K),float64,3829,46,1.19,3393
+P. Ts Min (K),float64,1749,2126,54.86,1630
+P. Ts Mean (K),float64,1749,2126,54.86,1638
+P. Ts Max (K),float64,1749,2126,54.86,1634
+P. Surf Press (EU),float64,3834,41,1.06,969
+P. Mag,float64,3819,56,1.45,1355
+P. Appar Size (deg),float64,3863,12,0.31,1180
+P. Period (days),float64,3725,150,3.87,2581
+P. Sem Major Axis (AU),float64,3840,35,0.9,2039
+P. Eccentricity,float64,3875,0,0.0,89
+P. Mean Distance (AU),float64,3840,35,0.9,420
+P. Inclination (deg),float64,724,3151,81.32,155
+P. Omega (deg),float64,3875,0,0.0,542
+S. Name,object,3875,0,0.0,2906
+S. Name HD,object,481,3394,87.59,374
+S. Name HIP,object,521,3354,86.55,388
+S. Constellation,object,3875,0,0.0,88
+S. Type,object,3791,84,2.17,293
+S. Mass (SU),float64,3828,47,1.21,214
+S. Radius (SU),float64,3763,112,2.89,366
+S. Teff (K),float64,3776,99,2.55,1580
+S. Luminosity (SU),float64,3847,28,0.72,2770
+S. [Fe/H],float64,2137,1738,44.85,373
+S. Age (Gyrs),float64,2322,1553,40.08,400
+S. Appar Mag,float64,2946,929,23.97,155
+S. Distance (pc),float64,2688,1187,30.63,1493
+S. RA (hrs),float64,3875,0,0.0,2762
+S. DEC (deg),float64,3875,0,0.0,2876
+S. Mag from Planet,float64,3829,46,1.19,235
+S. Size from Planet (deg),float64,3747,128,3.3,3624
+S. No. Planets,int64,3875,0,0.0,8
+S. No. Planets HZ,int64,3875,0,0.0,5
+S. Hab Zone Min (AU),float64,3760,115,2.97,1358
+S. Hab Zone Max (AU),float64,3760,115,2.97,1922
+P. HZD,float64,3829,46,1.19,596
+P. HZC,float64,3834,41,1.06,1006
+P. HZA,float64,3790,85,2.19,1009
+P. HZI,float64,3790,85,2.19,66
+P. SPH,float64,1801,2074,53.52,28
+P. Int ESI,int64,3875,0,0.0,1
+P. Surf ESI,int64,3875,0,0.0,1
+P. ESI,float64,3827,48,1.24,87
+S. HabCat,int64,3875,0,0.0,2
+P. Habitable,int64,3875,0,0.0,2
+P. Hab Moon,int64,3875,0,0.0,2
+P. Confirmed,int64,3875,0,0.0,2
+P. Disc. Method,object,3875,0,0.0,11
+P. Disc. Year,object,3875,0,0.0,28
+Unnamed: 68,float64,2,3873,99.95,1
