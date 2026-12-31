@@ -2,7 +2,7 @@ library(tidyverse)
 library(janitor)
 library(skimr)
 
-data <- read.csv("../data/raw/Habitability-PHL-EC-Dataset/PHL-EC.csv")
+data <- read.csv("../data/raw/PHL-EC.csv")
 data <- clean_names(data)
 
 dim(data)

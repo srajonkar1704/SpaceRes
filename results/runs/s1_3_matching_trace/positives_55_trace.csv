@@ -1,0 +1,56 @@
+phl_name,phl_host,phl_kepler,phl_koi,phl_confirmed,phl_disc_method,phl_habitable_class,in_nasa_norm,nasa_pl_name,nasa_host,in_model_via_key,in_tsm_norm,in_matched_via_key,n_missing_in_12,missing_features_12,nasa_over_phl_rade,nasa_over_phl_period,drop_stage,drop_reason
+GJ 163 c,GJ 163,,,1,Radial Velocity,psychroplanet,True,GJ 163 c,GJ 163,True,False,False,0,,1.3661,0.999633,MODEL_TO_MATCHED,"complete 12 features, but missing from tsm_validated_candidates.csv (non-transiting or missing sy_jmag/st_rad/pl_eqt)"
+GJ 180 b,GJ 180,,,0,Radial Velocity,mesoplanet,True,GJ 180 b,GJ 180,True,False,False,2,st_met;st_age,1.2857,0.985788,MODEL_TO_MATCHED,"not in tsm_validated_candidates.csv AND incomplete 12 features: st_met, st_age"
+GJ 180 c,GJ 180,,,0,Radial Velocity,mesoplanet,True,GJ 180 c,GJ 180,True,False,False,2,st_met;st_age,1.3616,0.999959,MODEL_TO_MATCHED,"not in tsm_validated_candidates.csv AND incomplete 12 features: st_met, st_age"
+GJ 273 b,GJ 273,,,1,Radial Velocity,mesoplanet,True,GJ 273 b,GJ 273,True,False,False,1,st_age,1.0634,0.999989,MODEL_TO_MATCHED,not in tsm_validated_candidates.csv AND incomplete 12 features: st_age
+GJ 3293 d,GJ 3293,,,1,Radial Velocity,psychroplanet,True,GJ 3293 d,GJ 3293,True,False,False,1,st_age,1.4432,1.000093,MODEL_TO_MATCHED,not in tsm_validated_candidates.csv AND incomplete 12 features: st_age
+GJ 3323 b,GJ 3323,,,1,Radial Velocity,mesoplanet,True,GJ 3323 b,GJ 3323,True,False,False,1,st_age,0.9609,1.000672,MODEL_TO_MATCHED,not in tsm_validated_candidates.csv AND incomplete 12 features: st_age
+GJ 422 b,GJ 422,,,0,Radial Velocity,mesoplanet,True,GJ 422 b,GJ 422,True,False,False,2,st_met;st_age,1.6818,0.769457,MODEL_TO_MATCHED,"not in tsm_validated_candidates.csv AND incomplete 12 features: st_met, st_age"
+GJ 667 C c,GJ 667 C,,,1,Radial Velocity,mesoplanet,True,GJ 667 C c,GJ 667 C,True,False,False,1,pl_eqt,1.1494,1.0,MODEL_TO_MATCHED,not in tsm_validated_candidates.csv AND incomplete 12 features: pl_eqt
+GJ 667 C e,GJ 667 C,,,0,Radial Velocity,psychroplanet,True,GJ 667 C e,GJ 667 C,True,False,False,1,pl_eqt,1.0357,1.0,MODEL_TO_MATCHED,not in tsm_validated_candidates.csv AND incomplete 12 features: pl_eqt
+GJ 667 C f,GJ 667 C,,,0,Radial Velocity,psychroplanet,True,GJ 667 C f,GJ 667 C,True,False,False,1,pl_eqt,1.0357,0.999898,MODEL_TO_MATCHED,not in tsm_validated_candidates.csv AND incomplete 12 features: pl_eqt
+GJ 682 c,GJ 682,,,0,Radial Velocity,psychroplanet,True,GJ 682 c,GJ 682,True,False,False,2,st_met;st_age,1.5052,1.0,MODEL_TO_MATCHED,"not in tsm_validated_candidates.csv AND incomplete 12 features: st_met, st_age"
+GJ 832 c,GJ 832,,,1,Radial Velocity,mesoplanet,False,,,False,False,False,0,,,,PHL_TO_NASA,no normalized P. Name match in ResDA/NASA_exoplanet_dataset.csv
+HD 283869 b,HD 283869,,,0,Primary Transit,mesoplanet,False,,,False,False,False,0,,,,PHL_TO_NASA,no normalized P. Name match in ResDA/NASA_exoplanet_dataset.csv (P. Confirmed == 0 in PHL-EC)
+HD 40307 g,HD 40307,,,0,Radial Velocity,psychroplanet,True,HD 40307 g,HD 40307,True,False,False,0,,1.4066,1.0,MODEL_TO_MATCHED,"complete 12 features, but missing from tsm_validated_candidates.csv (non-transiting or missing sy_jmag/st_rad/pl_eqt)"
+K2-18 b,K2-18,,,1,Transit,mesoplanet,True,K2-18 b,K2-18,True,True,False,1,st_age,1.058,0.999989,MODEL_TO_MATCHED,incomplete 12 features in exact match: st_age
+K2-3 d,K2-3,,,1,Transit,non-habitable,True,K2-3 d,K2-3,True,True,True,0,,0.9529,0.999687,RETAINED,retained in matched_data.csv
+K2-72 e,K2-72,,,1,Transit,mesoplanet,True,K2-72 e,K2-72,True,True,False,2,st_met;st_age,0.9214,0.999539,MODEL_TO_MATCHED,"incomplete 12 features in exact match: st_met, st_age"
+K2-9 b,K2-9,,,1,Transit,thermoplanet,True,K2-9 b,K2-9,True,True,False,1,pl_orbeccen,1.0,0.999989,MODEL_TO_MATCHED,incomplete 12 features in exact match: pl_orbeccen
+KIC-5522786 b,KIC-5522786,KIC-5522786 b,,1,Primary Transit,thermoplanet,False,,,False,False,False,0,,,,PHL_TO_NASA,no normalized P. Name match in ResDA/NASA_exoplanet_dataset.csv
+KOI-4427 b,KOI-4427,,,0,transit,hypopsychroplanet,False,,,False,False,False,0,,,,PHL_TO_NASA,no normalized P. Name match in ResDA/NASA_exoplanet_dataset.csv (P. Confirmed == 0 in PHL-EC)
+Kapteyn b,Kapteyn,,,0,Radial Velocity,psychroplanet,False,,,False,False,False,0,,,,PHL_TO_NASA,no normalized P. Name match in ResDA/NASA_exoplanet_dataset.csv (P. Confirmed == 0 in PHL-EC)
+Kepler-1090 b,Kepler-1090,Kepler-1090 b,,1,Transit,mesoplanet,True,Kepler-1090 b,Kepler-1090,True,True,True,0,,1.0,1.000001,RETAINED,retained in matched_data.csv
+Kepler-1229 b,Kepler-1229,Kepler-1229 b,,1,Transit,psychroplanet,True,Kepler-1229 b,Kepler-1229,True,True,True,0,,1.0,0.999988,RETAINED,retained in matched_data.csv
+Kepler-1410 b,Kepler-1410,Kepler-1410 b,,1,Transit,mesoplanet,True,Kepler-1410 b,Kepler-1410,True,True,True,0,,1.0,0.999937,RETAINED,retained in matched_data.csv
+Kepler-1540 b,Kepler-1540,Kepler-1540 b,,1,Transit,mesoplanet,True,Kepler-1540 b,Kepler-1540,True,True,True,0,,1.0,1.000025,RETAINED,retained in matched_data.csv
+Kepler-1544 b,Kepler-1544,Kepler-1544 b,,1,Transit,mesoplanet,True,Kepler-1544 b,Kepler-1544,True,True,True,0,,1.0,1.000007,RETAINED,retained in matched_data.csv
+Kepler-1552 b,Kepler-1552,Kepler-1552 b,,1,Transit,mesoplanet,True,Kepler-1552 b,Kepler-1552,True,True,True,0,,1.0041,1.00001,RETAINED,retained in matched_data.csv
+Kepler-1606 b,Kepler-1606,Kepler-1606 b,,1,Transit,thermoplanet,True,Kepler-1606 b,Kepler-1606,True,True,True,0,,1.0,0.999976,RETAINED,retained in matched_data.csv
+Kepler-1638 b,Kepler-1638,Kepler-1638 b,,1,Transit,mesoplanet,True,Kepler-1638 b,Kepler-1638,True,True,True,0,,1.0,0.999988,RETAINED,retained in matched_data.csv
+Kepler-1652 b,Kepler-1652,Kepler-1652 b,,1,Primary Transit,psychroplanet,True,Kepler-1652 b,Kepler-1652,True,True,True,0,,1.4286,0.999927,RETAINED,retained in matched_data.csv
+Kepler-174 d,Kepler-174,Kepler-174 d,518.03,1,Primary Transit,psychroplanet,True,Kepler-174 d,Kepler-174,True,True,True,0,,1.0046,1.000015,RETAINED,retained in matched_data.csv
+Kepler-186 f,Kepler-186,Kepler-186 f,,1,transit,hypopsychroplanet,True,Kepler-186 f,Kepler-186,True,True,True,0,,1.0,1.000032,RETAINED,retained in matched_data.csv
+Kepler-22 b,Kepler-22,Kepler-22 b,87.01,1,Primary Transit,mesoplanet,True,Kepler-22 b,Kepler-22,True,True,True,0,,0.8936,1.000013,RETAINED,retained in matched_data.csv
+Kepler-283 c,Kepler-283,Kepler-283 c,1298.02,1,Primary Transit,mesoplanet,True,Kepler-283 c,Kepler-283,True,True,True,0,,1.0055,1.00004,RETAINED,retained in matched_data.csv
+Kepler-296 e,Kepler-296,Kepler-296 e,1422.05,1,transit,mesoplanet,True,Kepler-296 e,Kepler-296,True,True,True,0,,1.0338,1.000062,RETAINED,retained in matched_data.csv
+Kepler-296 f,Kepler-296,Kepler-296 f,1422.04,1,transit,psychroplanet,True,Kepler-296 f,Kepler-296,True,True,True,0,,1.0286,0.999941,RETAINED,retained in matched_data.csv
+Kepler-298 d,Kepler-298,Kepler-298 d,1430.03,1,Primary Transit,mesoplanet,True,Kepler-298 d,Kepler-298,True,True,True,0,,1.0,1.000047,RETAINED,retained in matched_data.csv
+Kepler-438 b,Kepler-438,Kepler-438 b,,1,transit,mesoplanet,True,Kepler-438 b,Kepler-438,True,True,True,0,,1.0,1.000091,RETAINED,retained in matched_data.csv
+Kepler-440 b,Kepler-440,Kepler-440 b,,1,transit,mesoplanet,True,Kepler-440 b,Kepler-440,True,True,True,0,,1.0,1.000014,RETAINED,retained in matched_data.csv
+Kepler-442 b,Kepler-442,Kepler-442 b,,1,transit,psychroplanet,True,Kepler-442 b,Kepler-442,True,True,True,0,,1.0,0.999958,RETAINED,retained in matched_data.csv
+Kepler-443 b,Kepler-443,Kepler-443 b,,1,transit,mesoplanet,True,Kepler-443 b,Kepler-443,True,True,True,0,,1.0,0.999996,RETAINED,retained in matched_data.csv
+Kepler-452 b,Kepler-452,Kepler-452 b,,1,transit,mesoplanet,True,Kepler-452 b,Kepler-452,True,True,True,0,,1.0,1.000008,RETAINED,retained in matched_data.csv
+Kepler-61 b,Kepler-61,Kepler-61 b,1361.01,1,Primary Transit,mesoplanet,True,Kepler-61 b,Kepler-61,True,True,True,0,,1.0,0.999959,RETAINED,retained in matched_data.csv
+Kepler-62 e,Kepler-62,Kepler-62 e,701.03,1,Primary Transit,mesoplanet,True,Kepler-62 e,Kepler-62,True,True,False,1,pl_dens,1.0,0.999979,MODEL_TO_MATCHED,incomplete 12 features in exact match: pl_dens
+Kepler-62 f,Kepler-62,Kepler-62 f,701.04,1,Primary Transit,psychroplanet,True,Kepler-62 f,Kepler-62,True,True,False,1,pl_dens,1.0,1.000004,MODEL_TO_MATCHED,incomplete 12 features in exact match: pl_dens
+Kepler-705 b,Kepler-705,Kepler-705 b,,1,Transit,mesoplanet,True,Kepler-705 b,Kepler-705,True,True,True,0,,1.0,0.99993,RETAINED,retained in matched_data.csv
+LHS 1140 b,LHS 1140,,,1,Primary Transit,psychroplanet,True,LHS 1140 b,LHS 1140,True,True,True,0,,1.2098,0.999888,RETAINED,retained in matched_data.csv
+Proxima Cen b,Proxima Cen,,,1,Radial Velocity,psychroplanet,True,Proxima Cen b,Proxima Cen,True,False,False,2,st_met;st_age,0.9107,0.999522,MODEL_TO_MATCHED,"not in tsm_validated_candidates.csv AND incomplete 12 features: st_met, st_age"
+Ross 128 b,Ross 128,,,1,radial velocity,mesoplanet,True,Ross 128 b,Ross 128,True,False,False,0,,0.9652,0.999574,MODEL_TO_MATCHED,"complete 12 features, but missing from tsm_validated_candidates.csv (non-transiting or missing sy_jmag/st_rad/pl_eqt)"
+TRAPPIST-1 d,TRAPPIST-1,,,1,Primary Transit,mesoplanet,True,TRAPPIST-1 d,TRAPPIST-1,True,True,True,0,,1.0234,0.999807,RETAINED,retained in matched_data.csv
+TRAPPIST-1 e,TRAPPIST-1,,,1,Primary Transit,psychroplanet,True,TRAPPIST-1 e,TRAPPIST-1,True,True,True,0,,1.0,1.000166,RETAINED,retained in matched_data.csv
+TRAPPIST-1 f,TRAPPIST-1,,,1,Primary Transit,psychroplanet,True,TRAPPIST-1 f,TRAPPIST-1,True,True,True,0,,1.0048,0.999733,RETAINED,retained in matched_data.csv
+TRAPPIST-1 g,TRAPPIST-1,,,1,Primary Transit,hypopsychroplanet,True,TRAPPIST-1 g,TRAPPIST-1,True,True,True,0,,0.9991,1.000198,RETAINED,retained in matched_data.csv
+Wolf 1061 c,Wolf 1061,,,1,Radial Velocity,mesoplanet,True,Wolf 1061 c,Wolf 1061,True,False,False,1,st_age,1.1141,1.000106,MODEL_TO_MATCHED,not in tsm_validated_candidates.csv AND incomplete 12 features: st_age
+tau Cet e,tau Cet,,,0,radial velocity,mesoplanet,False,,,False,False,False,0,,,,PHL_TO_NASA,no normalized P. Name match in ResDA/NASA_exoplanet_dataset.csv (P. Confirmed == 0 in PHL-EC)

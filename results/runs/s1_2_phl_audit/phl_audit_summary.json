@@ -1,0 +1,148 @@
+{
+  "run_id": "s1_2_phl_audit",
+  "task_id": "S1-2",
+  "created_at_utc": "2026-12-24T08:27:32.619792+00:00",
+  "git": {
+    "branch": "experiments/final_touches",
+    "commit": "6fb19e5efaec6711de3cba981d8d0277e4c0f4b380a1a28e6b77277b8099be6c",
+    "commit_short": "6fb19e5",
+    "dirty": "True"
+  },
+  "inputs_sha256": {
+    "data/raw/PHL-EC.csv": "6cdfd3f364c4f24d2634febdb7585d7b67aece5f1c32f4ae4764e517689608e8",
+    "ResDA/NASA_exoplanet_dataset.csv": "6d9302e531d8b0fac02fd4efe4021037ad8ee5aee6b3014e4037b1ac1f6fbdee",
+    "data/processed/exoplanet_model_dataset.csv": "df20f18c1c8fd2817a47c9023d182eac899323e61fa9c9451168817086eeb3b3",
+    "data/processed/matched_data.csv": "9fc8706746402a0af549a947ec9a2e503e19e7803574d4a84d8248750b883b61"
+  },
+  "unnamed_columns_non_null": {
+    "Unnamed: 68": 2
+  },
+  "target_value_counts": {
+    "0": 3820,
+    "1": 55
+  },
+  "anomaly_pos_nonhabitable_class_count": 1,
+  "anomaly_neg_habitable_class_count": 1,
+  "duplicate_raw_p_name_rows": 0,
+  "duplicate_normalized_p_name_rows": 0,
+  "neg_in_warm_zone": 178,
+  "neg_in_hzd_minus1_to_1": 178,
+  "warm_eq_hzd_diffs": 0,
+  "rule_warm_r_le_2p5_mismatches": 0,
+  "rule_warm_rocky_comp_mismatches": 0,
+  "positives_mass_gt_10_eu": 13,
+  "positives_teff_outside_2600_7200": 5,
+  "positives_p_confirmed_eq_0": 11,
+  "positives_ranges": {
+    "n_positives": 55,
+    "p_radius_eu": {
+      "non_null": 55,
+      "min": 0.77,
+      "max": 2.5
+    },
+    "p_mass_eu": {
+      "non_null": 55,
+      "min": 0.41,
+      "max": 26.81
+    },
+    "p_min_mass_eu": {
+      "non_null": 18,
+      "min": 1.27,
+      "max": 9.9
+    },
+    "p_sflux_mean_eu": {
+      "non_null": 55,
+      "min": 0.2449781,
+      "max": 2.697889
+    },
+    "p_hzd": {
+      "non_null": 55,
+      "min": -0.99,
+      "max": 0.91
+    },
+    "p_esi": {
+      "non_null": 55,
+      "min": 0.52,
+      "max": 0.9
+    },
+    "s_teff_k": {
+      "non_null": 55,
+      "min": 2550.0,
+      "max": 8719.0
+    },
+    "p_mass_class_counts": {
+      "Superterran": 30,
+      "Terran": 24,
+      "Subterran": 1
+    },
+    "p_zone_class_counts": {
+      "Warm": 55
+    },
+    "p_habitable_class_counts": {
+      "mesoplanet": 31,
+      "psychroplanet": 17,
+      "thermoplanet": 3,
+      "hypopsychroplanet": 3,
+      "non-habitable": 1
+    }
+  },
+  "disc_year_last_10": {
+    "2009": 85,
+    "2010": 116,
+    "2011": 197,
+    "2012": 157,
+    "2013": 190,
+    "2014": 841,
+    "2015": 153,
+    "2016": 1577,
+    "2017": 147,
+    "2018": 70
+  },
+  "max_disc_year": 2018,
+  "max_disc_year_count": 70,
+  "probe_planet_presence": {
+    "TOI-700 d": false,
+    "TOI-700 e": false,
+    "Teegarden's Star b": false,
+    "Teegarden's Star c": false,
+    "K2-18 b": true,
+    "TRAPPIST-1 e": true,
+    "Kepler-1649 c": false,
+    "LP 890-9 c": false,
+    "Gliese 1002 b": false,
+    "TOI-1452 b": false,
+    "L 98-59 b": false,
+    "LHS 1140 b": true,
+    "Proxima Cen b": true,
+    "Wolf 1069 b": false,
+    "Ross 128 b": true
+  },
+  "st_lum_scale_check": {
+    "phl_vs_nasa_n": 3412,
+    "nasa_st_lum_range": [
+      -6.09,
+      3.8
+    ],
+    "phl_s_lum_range": [
+      1e-06,
+      622.266734
+    ],
+    "model_st_lum_range": [
+      -3.25727,
+      3.17
+    ],
+    "matched_st_lum_range": [
+      -3.25727,
+      1.25385
+    ],
+    "corr_st_lum_vs_log10_phl": 0.9488982286984773,
+    "corr_st_lum_vs_linear_phl": 0.3767083545525069,
+    "median_abs_diff_log10": 0.058141777856028753,
+    "median_abs_diff_linear": 1.043926,
+    "sb_check_n": 6138,
+    "sb_corr_vs_log10": 0.9849358361016523,
+    "sb_corr_vs_linear": 0.21949673917905357,
+    "sb_median_abs_diff_log10": 0.028057806074310937,
+    "sb_median_abs_diff_linear": 1.1030625537101209
+  }
+}

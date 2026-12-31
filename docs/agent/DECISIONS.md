@@ -1,0 +1,34 @@
+# SpaceRes Decisions Log (Append-Only)
+
+> **Source of truth:** Decisions made, rationale, and approval status. Never edit or delete prior entries; append superseding entries instead.
+
+| ID | Date | Decision | Rationale / Source | Approved By |
+|---|---|---|---|---|
+| `D-001` | 2026-12-24 | Replace historical objective (env vs TSM) with primary question: *Do ML and active learning on PHL habitability labels add anything beyond PHL's published criteria?* Keep TSM strictly as a separate observability score; treat `p_habitable` strictly as a catalogue-derived proxy label. Keep `reports/` unchanged as history. | Project master prompt §2 | User (master prompt) |
+| `D-002` | 2026-12-24 | Work directly on the existing branch `experiments/final_touches` (created by the user for this job) instead of creating `research/paper-audit`. | User instruction following `S0-0` review | User (2026-12-24) |
+| `D-003` | 2026-12-24 | Ignore `backend/` and `frontend/` (out of scope) and do **not** add `data/raw/` to `.gitignore` (still never stage `data/raw/`). | User instruction following `S0-0` review | User (2026-12-24) |
+| `D-004` | 2026-12-24 | Update legacy R scripts `ResDA/01_load_data.R` and `ResDA/03_target_analy.R` from `../data/raw/Habitability-PHL-EC-Dataset/PHL-EC.csv` to `../data/raw/PHL-EC.csv` to match local file location. | User instruction following `S0-0` review | User (2026-12-24) |
+| `D-005` | 2026-12-24 | Issue `APPROVED STAGE 1` separately after `APPROVED S0-1` (do not bundle Stage 1 start with `S0-1`). | User instruction following `S0-0` review | User (2026-12-24) |
+| `D-006` | 2026-12-24 | Web/literature research is permitted in Stage 1 (`S1-2`, `S1-7`, `S1-8`), but **no dataset downloads** without separate explicit approval. | User instruction following `S0-0` review | User (2026-12-24) |
+| `D-007` | 2026-12-24 | Create root `requirements.txt` from `.sr` Python 3.14.4 `pip freeze` (leaving `backend/requirements.txt` untouched). `xgboost` not yet installed or approved. | User instruction following `S0-0` review | User (2026-12-24) |
+| `D-008` | 2026-12-24 | `S0-0` approved (`APPROVED S0-0`). Commit changes explicitly **per stage** after approval (staging files by name). | User reply: `Approved S0-0 i want each stages changes committed explicitly` | User (2026-12-24) |
+| `D-009` | 2026-12-24 | `S0-1` approved (`APPROVED S0-1`) and Stage 1 approved (`APPROVED STAGE 1`). Supersedes commit timing in `D-008`: defer all Git commits until all work is completed, then commit explicitly once (all edits remain saved locally on disk; nothing pushed). | User reply: `Approved S0-1 && Approved stage 1 , we will commit all git changes at once whne everything is completed .` | User (2026-12-24) |
+| `D-010` | 2026-12-24 | `S1-1` approved (`APPROVED S1-1`); proceed to `S1-2`. | User reply: `Approved S1-1 and start S1-2` | User (2026-12-24) |
+| `D-011` | 2026-12-24 | `S1-2` approved (`APPROVED S1-2`); proceed to `S1-3`. | User reply: `approved s1-2 and start s1-3` | User (2026-12-24) |
+| `D-012` | 2026-12-24 | `S1-3` approved (`APPROVED S1-3`); added `lost_positives_explained.md` per user request. | User reply: `Approved S1-3` + request for separate lost-positives explanation doc | User (2026-12-24) |
+| `D-013` | 2026-12-24 | `S1-4` approved (`APPROVED S1-4`); proceed to `S1-5`. | User reply: `aPPROVED S1-4 && START S1-5` | User (2026-12-24) |
+| `D-014` | 2026-12-24 | `S1-5` approved (`APPROVED S1-5`); added `prior_pipeline_and_shortcomings.md` per user request; proceed to `S1-6`. | User reply: `APPROVED S1-5 and start S1-6` + request for shortcomings summary file | User (2026-12-24) |
+| `D-015` | 2026-12-24 | `S1-6` approved and `S1-7` authorized (interpreting user reply `APPROVED S1-7` after `S1-6` report). | User reply: `APPROVED S1-7` | User (2026-12-24) |
+| `D-016` | 2026-12-24 | `S1-7` approved (`APPROVED S1-7`); proceed to `S1-8`. | User reply: `approved s1-7 and start S1-8` | User (2026-12-24) |
+| `D-017` | 2026-12-24 | `S1-8` approved (`APPROVED S1-8`); proceed to `S1-9`. | User reply: `Approved S1-8 and start S1-9` | User (2026-12-24) |
+| `D-018` | 2026-12-24 | `S1-9` approved (`APPROVED S1-9`) and `APPROVED STAGE 2`: `METHODOLOGY.md` is now **FROZEN**. Approved installing `xgboost` in `.sr`. Approved downloading a newer PHL snapshot for `S2-7` only into an isolated `results/runs/s2_7_temporal/` folder without modifying any existing `data/`, `results/`, or `notebook/` files. | User reply: `APPROVED S1-9 and APPROVED STAGE 2; Approve installing xgboost; Download the dataset only if it will not affect the existing experiments and results.` | User (2026-12-24) |
+| `D-019` | 2026-12-24 | `S2-1` approved (`APPROVED S2-1`); proceed to `S2-2`. | User reply: `APPROVED S2-1 and start S2-2` | User (2026-12-24) |
+| `D-020` | 2026-12-24 | `S2-2` approved (`APPROVED S2-2`); proceed to `S2-3` (with `verbose=10` and full documentation of findings for Stage 3 paper). | User reply: `APPROVED S2-2 and start to S2-3` | User (2026-12-24) |
+| `D-021` | 2026-12-25 | `S2-3` approved (`APPROVED S2-3`); proceed to `S2-4`. | User reply: `Approved s2-3 and proceed to s2-4 . Document the above findings` | User (2026-12-25) |
+| `D-022` | 2026-12-31 | `S2-4` approved (`APPROVED S2-4`); proceed to `S2-5`. | User reply: `Approved s2-4 and proceed to s2-5` | User (2026-12-31) |
+| `D-023` | 2026-12-31 | `S2-5` approved (`APPROVED S2-5`); proceed to `S2-6`, and confirmed downloading a dated newer PHL/HWC snapshot into `results/runs/s2_7_temporal/` for `S2-7`. | User reply: `Approved S2-5 and proceed to S2-6. You can download a new dataset for S2-7 as you want it` | User (2026-12-31) |
+| `D-024` | 2026-12-31 | `S2-6` approved (`APPROVED S2-6`); proceed to `S2-7`. | User reply: `approved s2-6 and proceed to s2-7` | User (2026-12-31) |
+| `D-025` | 2026-12-31 | `S2-7` approved (`APPROVED S2-7`) and `APPROVED STAGE 3`: Stage 2 experiments finalized; proceed to `S3-1` (script-generated tables, figures, and traceability matrix). | User reply: `approved s2-7  and approved Stage 3` | User (2026-12-31) |
+| `D-026` | 2026-12-31 | `S3-1` approved (`APPROVED S3-1`); proceed to `S3-2` (technical research documentation suite in `docs/research/`). | User reply: `approved s3-1 and proceed s3-2` | User (2026-12-31) |
+| `D-027` | 2026-12-31 | `S3-2` approved (`APPROVED S3-2`); proceed to `S3-3` (final integrity, test, and Git sign-off check). | User reply: `approved s3-2 and proceed with s3-3` | User (2026-12-31) |
+| `D-028` | 2026-12-31 | `S3-3` approved (`APPROVED S3-3`); approved refreshing `requirements.txt` (including `xgboost==3.5.0`), staging `results/runs/` and all Stage 0–3 deliverables explicitly by name, committing on `experiments/final_touches`, and pushing to `origin`. | User reply: `approved s3-3 Commit and push the files on the branch "experiments/final_touches" Refresh requirements.txt and include results/runs/` | User (2026-12-31) |

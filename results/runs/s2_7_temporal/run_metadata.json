@@ -1,0 +1,38 @@
+{
+  "run_id": "s2_7_temporal",
+  "task_id": "S2-7",
+  "created_at_utc": "2026-12-31T13:48:10.180042+00:00",
+  "command": ".sr/bin/python -m research.experiments.s2_7_temporal",
+  "git": {
+    "branch": "experiments/final_touches",
+    "commit": "6fb19e5efaec6711de3cba981d8d0277e4c0f4b380a1a28e6b77277b8099be6c",
+    "commit_short": "6fb19e5",
+    "dirty": "True"
+  },
+  "environment": {
+    "python": "3.14.4",
+    "executable": "/home/srajonk/Desktop/Github/SpaceRes/.sr/bin/python",
+    "packages": {
+      "numpy": "2.5.5",
+      "pandas": "2.3.3",
+      "scipy": "1.18.1",
+      "scikit-learn": "1.10.0",
+      "xgboost": "3.5.0",
+      "joblib": "1.6.0",
+      "PyYAML": "6.0.5",
+      "pytest": "9.2.0"
+    }
+  },
+  "inputs_sha256": {
+    "results/runs/s2_1_dataset_build/audited_dataset.csv": "c8231e17a8c54574334af7bbe55ca84dd81afdc7b10bc2137f1f6974927d6c6f",
+    "data/raw/PHL-EC.csv": "6cdfd3f364c4f24d2634febdb7585d7b67aece5f1c32f4ae4764e517689608e8",
+    "results/runs/s2_7_temporal/snapshots/hwc_2026-12-31.csv": "cc8a68b0181e87ab00ddae9d7cedb6ead10a43cbaa43fb5fdb349af8aaf20e3a"
+  },
+  "seeds": [
+    101
+  ],
+  "config": {
+    "snapshot_url": "https://www.hpcf.upr.edu/~abel/phl/hwc/data/hwc.csv",
+    "snapshot_date": "2026-12-31"
+  }
+}

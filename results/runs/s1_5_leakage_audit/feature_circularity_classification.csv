@@ -1,0 +1,14 @@
+feature,leakage_class,rationale
+pl_rade,Direct PHL label input,Used directly in PHL size threshold (R <= 2.5 R_earth; conservative <= 1.6 R_earth).
+pl_bmasse,Direct PHL label input,Used in PHL mass/minimum-mass threshold (M <= 10 M_earth; conservative <= 3 M_earth); mixes M sin i & M-R estimates.
+pl_insol,Direct PHL label input,Directly determines whether planet lies inside Kopparapu HZ flux bounds (S_eff(T_eff)).
+st_teff,Direct PHL label input,Inputs directly into Kopparapu et al. (2013/2014) polynomial S_eff(T_eff) HZ boundaries.
+st_lum,Direct PHL label input (redundant),"Together with pl_orbsmax and pl_orbeccen, determines S_eff = L / a^2 (or eccentricity-averaged flux)."
+pl_orbsmax,Direct PHL label input (redundant),Determines stellar flux / HZ distance together with st_lum.
+pl_orbeccen,Direct PHL label input (eccentric HZ),Modulates mean/min/max orbital flux S = L / (a^2 * sqrt(1 - e^2)) and peri/apastron excursions.
+pl_dens,Derived proxy (M/R^3),Algebraic function of pl_bmasse and pl_rade; strongly encodes rocky vs gaseous composition.
+pl_eqt,Derived proxy (flux/albedo),Directly proportional to pl_insol^(1/4); encodes HZ thermal regime.
+st_mass,Stellar context (correlated),"Not in PHL rule directly, but strongly correlated with st_teff and st_lum on the main sequence."
+st_met,Independent stellar context,Stellar metallicity [Fe/H]; not part of PHL habitability criteria.
+st_age,Independent stellar context,Stellar age (Gyr); not part of PHL habitability criteria (though high missingness).
+calculated_tsm,Observability metric (not PHL),"Transmission Spectroscopy Metric; depends on R_p, T_eq, M_p, R_s, J_mag — not a habitability criterion."

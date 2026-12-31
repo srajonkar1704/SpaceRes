@@ -1,0 +1,8 @@
+dataset,rows,columns,label_counts,unique_hosts,positive_hosts,sha256_prefix
+data/raw/PHL-EC.csv,3875,69,"{""0"": 3820, ""1"": 55}",2906.0,47.0,6cdfd3f364c4
+ResDA/NASA_exoplanet_dataset.csv,6477,46,{},4868.0,,6d9302e531d8
+data/processed/tsm_validated_candidates.csv,4633,58,{},3552.0,,4cb387801882
+data/processed/tsm_nasa_validation.csv,4633,5,{},,,e03a8d129847
+data/processed/exoplanet_model_dataset.csv,3465,14,"{""0"": 3416, ""1"": 49}",2575.0,41.0,df20f18c1c8f
+data/processed/matched_data.csv,2587,15,"{""0"": 2558, ""1"": 29}",1921.0,25.0,9fc870674640
+results/runs/s2_1_dataset_build/audited_dataset.csv,3465,60,"{""0"": 3416, ""1"": 49}",2572.0,41.0,c8231e17a8c5

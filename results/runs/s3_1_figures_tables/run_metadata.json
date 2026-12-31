@@ -1,0 +1,39 @@
+{
+  "run_id": "s3_1_figures_tables",
+  "task_id": "S3-1",
+  "created_at_utc": "2026-12-31T14:07:02.093486+00:00",
+  "command": ".sr/bin/python -m research.reporting.s3_1_generate_artifacts",
+  "git": {
+    "branch": "experiments/final_touches",
+    "commit": "6fb19e5efaec6711de3cba981d8d0277e4c0f4b380a1a28e6b77277b8099be6c",
+    "commit_short": "6fb19e5",
+    "dirty": "True"
+  },
+  "environment": {
+    "python": "3.14.4",
+    "executable": "/home/srajonk/Desktop/Github/SpaceRes/.sr/bin/python",
+    "packages": {
+      "numpy": "2.5.5",
+      "pandas": "2.3.3",
+      "scipy": "1.18.1",
+      "scikit-learn": "1.10.0",
+      "xgboost": "3.5.0",
+      "joblib": "1.6.0",
+      "PyYAML": "6.0.5",
+      "pytest": "9.2.0"
+    }
+  },
+  "inputs_sha256": {
+    "results/runs/s2_2_primary_cv/model_summary.csv": "b5e4e78872c621a8d8cc02c6d19c3e178ffd5ed38d701fbea09cc56e06888e16",
+    "results/runs/s2_3_ablations/ablation_summary.csv": "08781dd1168a1378cc0cc4e36275546e65b5ffb45d36fecef31e34a71165730a",
+    "results/runs/s2_4_active_learning/al_curve_summary.csv": "f37ab3d7c56bfdd1be666c63bbc3fba6be97a3ed39b21730fc0bf5fb4b73ff1f",
+    "results/runs/s2_5_robustness/mc_error_resampling.csv": "09283442c5bae21add23ad5b2c1e1ed3557801f3dde57b6f3d5fdbdbcc6b348e",
+    "results/runs/s2_6_tsm_shortlist/shortlist_tsm_summary.csv": "563984ccf6f0844aa4603144d08fe3a8a4dbc3a29bf02748d1c93766cebd4641",
+    "results/runs/s2_7_temporal/temporal_evaluation_metrics.csv": "db37ffc0ddfea927824dcad12417e91be81a0150c3a3a82a19718e30be664f21"
+  },
+  "seeds": [],
+  "config": {
+    "n_tables": 10,
+    "n_figures": 4
+  }
+}
